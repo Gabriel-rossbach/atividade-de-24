@@ -33,13 +33,10 @@ class MyApp extends StatelessWidget {
         ),
         bottomNavigationBar: BottomNavigationBar(
           items: [
+            BottomNavigationBarItem(icon: Icon(Icons.person), label: 'perfil'),
             BottomNavigationBarItem(
-              icon: Icon(Icons.import_contacts),
-              label: 'teste',
-            ),
-            BottomNavigationBarItem(
-              icon: Icon(Icons.import_contacts),
-              label: 's',
+              icon: Icon(Icons.settings, color: greenColor),
+              label: 'configurações',
             ),
           ],
         ),
